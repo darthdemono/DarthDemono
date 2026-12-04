@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/github/stars/darthdemono?style=for-the-badge&color=323330&labelColor=323330" alt="Total stars">
 </div>
 
-Well, hello there! I'm a Fortinet Certified Associate and a writer with knowledge in Political Theory, Logic, and Philosophy.
+Well, hello there! I'm a Second-year Computer Science student at Eötvös Loránd University, Stipendium Hungaricum scholar, Fortinet Certified Associate who designs and ships open source software and a writer.
 
 My journey with the world of Internet Technology has existed since the very beginning of my life. In a few short years, I transitioned from playing with small cell phones and watching box televisions into the realm of smartphones. My curious nature led me to explore whatever I touched. I remember accidentally bricking my dad’s Galaxy J7 while attempting to gain root access, and, obviously, I got the punishment I deserved. I also completely broke down the PC to its bare circuits. Curiosity killed the cat, but satisfaction brought it back.
 
