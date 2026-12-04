@@ -65,10 +65,14 @@ Networking, self-hosting and the rest, which `skillicons` has no icons for:
 ## Projects
 
 <div align="center">
+  <table>
+    <tr>
+      <td align="center"><a href="https://github.com/darthdemono/UnENVerse"><img src="https://stats.darthdemono.com/api/pin?username=darthdemono&repo=UnENVerse&theme=dark" alt="UnENVerse"></a><br><a href="https://github.com/darthdemono/UnENVerse/releases"><img src="https://img.shields.io/github/downloads/darthdemono/UnENVerse/total?label=downloads&style=for-the-badge&color=323330&labelColor=323330" alt="Total downloads of UnENVerse"></a></td>
+      <td align="center"><a href="https://github.com/darthdemono/PingDD"><img src="https://stats.darthdemono.com/api/pin?username=darthdemono&repo=PingDD&theme=dark" alt="PingDD"></a><br><a href="https://github.com/darthdemono/PingDD/releases"><img src="https://img.shields.io/github/downloads/darthdemono/PingDD/total?label=downloads&style=for-the-badge&color=323330&labelColor=323330" alt="Total downloads of PingDD"></a></td>
+    </tr>
+  </table>
   <a href="https://github.com/darthdemono/Dossify"><img src="https://stats.darthdemono.com/api/pin?username=darthdemono&repo=Dossify&theme=dark" alt="Dossify"></a>
   <a href="https://github.com/darthdemono/EltePortal"><img src="https://stats.darthdemono.com/api/pin?username=darthdemono&repo=EltePortal&theme=dark" alt="EltePortal"></a>
-  <a href="https://github.com/darthdemono/UnENVerse"><img src="https://stats.darthdemono.com/api/pin?username=darthdemono&repo=UnENVerse&theme=dark" alt="UnENVerse"></a>
-  <a href="https://github.com/darthdemono/PingDD"><img src="https://stats.darthdemono.com/api/pin?username=darthdemono&repo=PingDD&theme=dark" alt="PingDD"></a>
   <a href="https://github.com/darthdemono/sl2-analyzer"><img src="https://stats.darthdemono.com/api/pin?username=darthdemono&repo=sl2-analyzer&theme=dark" alt="sl2-analyzer"></a>
   <a href="https://github.com/darthdemono/AMOLED-Serenity"><img src="https://stats.darthdemono.com/api/pin?username=darthdemono&repo=AMOLED-Serenity&theme=dark" alt="AMOLED-Serenity"></a>
 </div>
@@ -85,8 +89,8 @@ Networking, self-hosting and the rest, which `skillicons` has no icons for:
 | **[hyperos-dashboard-history-exporter](https://github.com/darthdemono/hyperos-dashboard-history-exporter)** | A Java exporter for HyperOS dashboard history. |
 | **[PingDD](http://pingdd.darthdemono.com/)** | A cross-platform TCP "ping" tool written in C. Instead of ICMP it checks a specific TCP port and tells you whether it's reachable, how fast the connection handshake completes, and optionally logs every attempt to CSV. Built for network administrators testing availability and responsiveness on remote servers. |
 | **[AMOLED Serenity](https://github.com/darthdemono/AMOLED-Serenity)** | A smooth, low-contrast Obsidian theme designed specifically for AMOLED screens. |
-| **[UltimateRedist](https://github.com/darthdemono/UltimateRedist)** | A PowerShell solution that automates installing essential redistributables and .NET runtimes using Winget. |
-| **[InstallWinget](https://github.com/darthdemono/InstallWinget)** | A PowerShell script that installs Winget with all dependencies, bypassing installation issues on PowerShell 7. |
+| **[UltimateRedist](https://github.com/darthdemono/UltimateRedist)** | A PowerShell solution that automates installing essential redistributables and .NET runtimes using Winget. <br><a href="https://github.com/darthdemono/UltimateRedist/releases"><img src="https://img.shields.io/github/downloads/darthdemono/UltimateRedist/total?label=downloads&style=flat-square&color=323330&labelColor=323330" alt="Total downloads of UltimateRedist"></a> |
+| **[InstallWinget](https://github.com/darthdemono/InstallWinget)** | A PowerShell script that installs Winget with all dependencies, bypassing installation issues on PowerShell 7. <br><a href="https://github.com/darthdemono/InstallWinget/releases"><img src="https://img.shields.io/github/downloads/darthdemono/InstallWinget/total?label=downloads&style=flat-square&color=323330&labelColor=323330" alt="Total downloads of InstallWinget"></a> |
 | **[Spotipython](https://github.com/darthdemono/Spotipython)** | Uses the Spotify API to fetch detailed information about albums, artists, and tracks, either from an album link or by searching for specific tracks. |
 | **[Discord.py Bot](https://github.com/darthdemono/Discord.py)** | How I learned APIs and Python: a Discord bot with a loop function that displayed my Instagram and YouTube data over their APIs. Old, and I'm not sure it still works. |
 
